@@ -1,22 +1,25 @@
+
+
 ### Memory
 
 - Short Term Memory
-scope: current conversation/session only
-duration: temporary
-purpose: maintain context within a single iteration
-implementation: in memory 
-
-What to store
-- conversation history
-- working state
-- task completion checkpoint
+  - scope: current conversation/session only
+  - duration: temporary
+  - purpose: maintain context within a single iteration
+  - implementation: in memory 
+  - What to store
+    - conversation history
+    - working state
+    - task completion checkpoint
 
 - Long Term Memory
-scope: across multiple sessions and conversations
-duration: persistent
-purpose: build knowledge, remember user preferences
-implementation: databases, vector store, knowledge graph
-examples: user profile, learned facts, historical interactions
+  - scope: across multiple sessions and conversations
+  - duration: persistent
+  - purpose: build knowledge, remember user preferences
+  - implementation: databases, vector store, knowledge graph
+  - examples: user profile, learned facts, historical interactions
+
+---
 
 ### Memory Distinctions
 
@@ -26,6 +29,7 @@ examples: user profile, learned facts, historical interactions
 
 - **Procedural Memory**: This is the agent's memory of how to perform tasks or follow procedures. It's the "how-to" knowledge. For example, knowing the steps to take to book a flight, or the syntax of a programming language, is procedural memory.
 
+---
 
 ### Agent Architectures
 
@@ -46,6 +50,8 @@ A single-agent architecture consists of one autonomous agent responsible for han
     -   **Scalability Issues**: Can become overly complex and difficult to maintain as new capabilities are added.
     -   **Performance Bottlenecks**: Can struggle with tasks that require parallel processing.
 
+---
+
 #### Multi-Agent Architecture
 
 A multi-agent architecture involves a system of multiple autonomous agents that interact with each other to solve a problem or achieve a common goal. These agents can communicate, coordinate, and negotiate to perform tasks that are beyond the capabilities of any single agent.
@@ -65,6 +71,7 @@ A multi-agent architecture involves a system of multiple autonomous agents that 
     -   **Emergent Behavior**: The interactions between agents can lead to unexpected and sometimes undesirable outcomes.
     -   **Credit Assignment**: It can be difficult to determine which agent contributed to a particular outcome, making it hard to assign credit or blame.
 
+---
 
 ### When to Choose Each Architecture
 
