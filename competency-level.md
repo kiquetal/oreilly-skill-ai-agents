@@ -18,10 +18,13 @@ purpose: build knowledge, remember user preferences
 implementation: databases, vector store, knowledge graph
 examples: user profile, learned facts, historical interactions
 
-Types of Long-Term Memory:
-- Semantic memory: facts and knowledge
-- Episodic memory: past experiences and events (historical interactions, task records)
-- Procedural memory: instructions and rules
+### Memory Distinctions
+
+- **Semantic Memory**: This is the agent's knowledge base of facts, concepts, and the relationships between them. It's like a textbook or encyclopedia. For example, knowing that "Paris is the capital of France" is semantic memory.
+
+- **Episodic Memory**: This refers to the agent's memory of specific events or "episodes" from its past interactions. It's autobiographical. For example, remembering "the user asked me to write a poem yesterday" is an episodic memory.
+
+- **Procedural Memory**: This is the agent's memory of how to perform tasks or follow procedures. It's the "how-to" knowledge. For example, knowing the steps to take to book a flight, or the syntax of a programming language, is procedural memory.
 
 ### Writing Strategies for Long-Term Memory
 
