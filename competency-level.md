@@ -33,7 +33,7 @@ examples: user profile, learned facts, historical interactions
 
 A single-agent architecture consists of one autonomous agent responsible for handling all tasks and making all decisions. It operates independently to perceive its environment, process information, and execute actions to achieve its goals.
 
--   **Structure**: Monolithic, with a single control loop or decision-making engine.
+-   **Structure**: Monolithic, with a single control loop or decision-making engine. The popular ReAct (Reasoning and Acting) framework is a classic example of this, where a single agent goes through a Thought-Action-Observation loop.
 -   **Example**: A chatbot that answers user queries, a personal assistant that manages a calendar, or a simple game-playing AI.
 
 #### Multi-Agent Architecture
