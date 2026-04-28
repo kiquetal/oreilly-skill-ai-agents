@@ -26,12 +26,29 @@ examples: user profile, learned facts, historical interactions
 
 - **Procedural Memory**: This is the agent's memory of how to perform tasks or follow procedures. It's the "how-to" knowledge. For example, knowing the steps to take to book a flight, or the syntax of a programming language, is procedural memory.
 
-### Writing Strategies for Long-Term Memory
 
-| aspect | hot path | background |
+### Agent Architectures
+
+#### Single-Agent Architecture
+
+A single-agent architecture consists of one autonomous agent responsible for handling all tasks and making all decisions. It operates independently to perceive its environment, process information, and execute actions to achieve its goals.
+
+-   **Structure**: Monolithic, with a single control loop or decision-making engine.
+-   **Example**: A chatbot that answers user queries, a personal assistant that manages a calendar, or a simple game-playing AI.
+
+#### Multi-Agent Architecture
+
+A multi-agent architecture involves a system of multiple autonomous agents that interact with each other to solve a problem or achieve a common goal. These agents can communicate, coordinate, and negotiate to perform tasks that are beyond the capabilities of any single agent.
+
+-   **Structure**: Distributed and decentralized. Agents often have specialized roles or expertise.
+-   **Example**: A team of agents for software development (e.g., a planner, a coder, a tester), a smart grid managed by agents controlling energy distribution, or a simulation of a complex ecosystem.
+
+### When to Choose Each Architecture
+
+| Characteristic | Best for Single-Agent | Best for Multi-Agent |
 | :--- | :--- | :--- |
-| **when** | during user interaction | after response delivered |
-| **timing** | real-time, blocks response | separate background process |
-| **pros** | immediate availability, user transparency, always synchronized | no latency impact, separation of concerns, scalable batch processing |
-| **cons** | adds response latency, agent multitasking burden, error propagation risk | delayed availability, timing complexity, no user visibility |
-| **best for** | critical preferences, explicit memory commands | complex extraction, high-volume applications |
+| **Task Complexity** | Simple, well-defined, and can be handled by a single entity. | Complex, requires diverse skills, can be broken down into sub-tasks. |
+| **Environment** | Stable and predictable. | Dynamic, uncertain, and requires parallel processing. |
+| **Scalability** | Limited. Adding more capabilities can make the single agent overly complex. | High. New agents can be added to handle new tasks or increase capacity. |
+| **Robustness** | A single point of failure. If the agent fails, the system fails. | More resilient. The system can often continue functioning even if some agents fail. |
+| **Specialization** | Generalist approach, the agent must know how to do everything. | Allows for specialized agents, each an expert in a specific domain. |
