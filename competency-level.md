@@ -36,6 +36,16 @@ A single-agent architecture consists of one autonomous agent responsible for han
 -   **Structure**: Monolithic, with a single control loop or decision-making engine. The popular ReAct (Reasoning and Acting) framework is a classic example of this, where a single agent goes through a Thought-Action-Observation loop.
 -   **Example**: A chatbot that answers user queries, a personal assistant that manages a calendar, or a simple game-playing AI.
 
+-   **Pros**:
+    -   **Simplicity**: Easier to design, implement, and debug.
+    -   **Predictability**: Centralized control leads to more straightforward and traceable behavior.
+    -   **Low Overhead**: No need for inter-agent communication protocols.
+
+-   **Cons**:
+    -   **Single Point of Failure**: If the agent fails, the entire system stops.
+    -   **Scalability Issues**: Can become overly complex and difficult to maintain as new capabilities are added.
+    -   **Performance Bottlenecks**: Can struggle with tasks that require parallel processing.
+
 #### Multi-Agent Architecture
 
 A multi-agent architecture involves a system of multiple autonomous agents that interact with each other to solve a problem or achieve a common goal. These agents can communicate, coordinate, and negotiate to perform tasks that are beyond the capabilities of any single agent.
