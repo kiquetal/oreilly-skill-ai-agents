@@ -50,8 +50,21 @@ A single-agent architecture consists of one autonomous agent responsible for han
 
 A multi-agent architecture involves a system of multiple autonomous agents that interact with each other to solve a problem or achieve a common goal. These agents can communicate, coordinate, and negotiate to perform tasks that are beyond the capabilities of any single agent.
 
--   **Structure**: Distributed and decentralized. Agents often have specialized roles or expertise.
+-   **Structure**: Distributed and decentralized. Agents often have specialized roles or expertise and collaborate to achieve a shared objective.
 -   **Example**: A team of agents for software development (e.g., a planner, a coder, a tester), a smart grid managed by agents controlling energy distribution, or a simulation of a complex ecosystem.
+
+-   **Pros**:
+    -   **Scalability & Parallelism**: Tasks can be executed in parallel by different agents, improving performance.
+    -   **Robustness & Resilience**: The system can continue to function even if some agents fail.
+    -   **Specialization**: Allows for the creation of highly specialized agents that are experts in a specific domain.
+    -   **Modularity**: New agents can be added to the system to introduce new capabilities without modifying existing agents.
+
+-   **Cons**:
+    -   **Complexity**: Can be difficult to design, debug, and manage due to the interactions between agents.
+    -   **Communication Overhead**: Agents need to communicate and coordinate, which adds complexity and can be a performance bottleneck.
+    -   **Emergent Behavior**: The interactions between agents can lead to unexpected and sometimes undesirable outcomes.
+    -   **Credit Assignment**: It can be difficult to determine which agent contributed to a particular outcome, making it hard to assign credit or blame.
+
 
 ### When to Choose Each Architecture
 
