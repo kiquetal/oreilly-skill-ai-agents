@@ -71,6 +71,23 @@ A multi-agent architecture involves a system of multiple autonomous agents that 
     -   **Emergent Behavior**: The interactions between agents can lead to unexpected and sometimes undesirable outcomes.
     -   **Credit Assignment**: It can be difficult to determine which agent contributed to a particular outcome, making it hard to assign credit or blame.
 
+#### Multi-Agent Pattern Variations
+
+While multi-agent systems generally leverage collaboration, they are typically structured according to these primary architectural patterns:
+
+- **Sequential**: Agents act in a predefined chain or pipeline. The output of one agent serves as the input for the next. This pattern is ideal for linear workflows where a complex task can be logically broken down into a sequence of dependent steps (e.g., Drafting -> Reviewing -> Polishing).
+  - *Pros*: Easy to track and debug; high predictability.
+  - *Cons*: Rigid; bottlenecking occurs if one agent is slow.
+
+- **Supervisor (Hierarchical)**: A central "supervisor" or "orchestrator" agent manages specialized worker agents. The supervisor breaks down the goal, assigns sub-tasks to workers, reviews their output, and decides if the task is complete or requires more work.
+  - *Pros*: Highly efficient for complex, non-linear tasks; clear delegation of authority.
+  - *Cons*: The supervisor agent becomes a potential bottleneck and single point of failure for strategy.
+
+- **Network (Swarm/Collaborative)**: Agents exist in a peer-to-peer, decentralized network. They communicate directly with each other to solve problems.
+  - *Pros*: Highly flexible and adaptable; emergent problem-solving capability.
+  - *Cons*: Extremely difficult to control, debug, or predict; high communication overhead.
+
+
 ---
 
 ### When to Choose Each Architecture
