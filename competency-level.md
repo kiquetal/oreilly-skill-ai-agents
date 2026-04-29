@@ -83,10 +83,9 @@ While multi-agent systems generally leverage collaboration, they are typically s
   - *Pros*: Highly efficient for complex, non-linear tasks; clear delegation of authority.
   - *Cons*: The supervisor agent becomes a potential bottleneck and single point of failure for strategy.
 
-- **Network (Swarm/Collaborative)**: Agents exist in a peer-to-peer, decentralized network. They communicate directly with each other to solve problems.
-  - *Pros*: Highly flexible and adaptable; emergent problem-solving capability.
-  - *Cons*: Extremely difficult to control, debug, or predict; high communication overhead.
-
+- **Network (Swarm/Collaborative)**: Agents exist in a peer-to-peer, decentralized network. They communicate directly with each other to solve problems. Often, a **triage** mechanism (or a "router" agent) is used at the entry point to analyze the incoming request, determine the intent, and route the task to the most appropriate agent or sub-group in the network.
+  - *Pros*: Highly flexible and adaptable; emergent problem-solving capability; efficient request distribution.
+  - *Cons*: Extremely difficult to control, debug, or predict; high communication overhead; the triage component can become a bottleneck.
 
 ---
 
