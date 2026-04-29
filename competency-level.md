@@ -97,4 +97,4 @@ While multi-agent systems generally leverage collaboration, they are typically s
 | **Environment** | Stable and predictable. | Dynamic, uncertain, and requires parallel processing. |
 | **Scalability** | Limited. Adding more capabilities can make the single agent overly complex. | High. New agents can be added to handle new tasks or increase capacity. |
 | **Robustness** | A single point of failure. If the agent fails, the system fails. | More resilient. The system can often continue functioning even if some agents fail. |
-| **Specialization** | Generalist approach, the agent must know how to do everything. | Allows for specialized agents, each an expert in a specific domain. |
+| **Specialization** | Generalist approach, the agent must know how to do everything. | Allows for specialized agents, each an expert in a specific domain, enhancing overall system precision. |
